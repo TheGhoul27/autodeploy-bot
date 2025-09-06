@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic>=2
+pydantic-settings
+gitpython
+jinja2
+python-dotenv
+typer
+rich

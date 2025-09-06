@@ -1,0 +1,17 @@
+variable "region" {
+  description = "AWS region"
+  type        = string
+  default     = "{{ plan.get('region', 'us-east-1') }}"
+}
+
+variable "instance_type" {
+  description = "EC2 instance type"
+  type        = string
+  default     = "{{ plan.get('instance_type', 't3.micro') }}"
+}
+
+variable "open_ssh" {
+  description = "Whether to open SSH (port 22) to the world"
+  type        = bool
+  default     = false
+}
